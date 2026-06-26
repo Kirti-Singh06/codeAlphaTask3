@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jordan Ellis — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Jordan Ellis, a full-stack developer building fast, accessible web products.">
+
+<!-- ============================================================
+  CUSTOMIZE ME: search this file for "EDIT:" comments to find
+  every spot that should be replaced with your own info.
+============================================================= -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- corner crosshair marks, purely decorative, fixed to viewport -->
+<div class="crosshair crosshair--tl" aria-hidden="true"></div>
+<div class="crosshair crosshair--tr" aria-hidden="true"></div>
+<div class="crosshair crosshair--bl" aria-hidden="true"></div>
+<div class="crosshair crosshair--br" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">
+      <span class="nav__mark-bracket">[</span>JE<span class="nav__mark-bracket">]</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about" data-nav>01 — About</a>
+      <a href="#skills" data-nav>02 — Skills</a>
+      <a href="#projects" data-nav>03 — Projects</a>
+      <a href="#resume" data-nav>04 — Resume</a>
+      <a href="#contact" data-nav>05 — Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>FIG. 00 — INTRODUCTION</p>
+      <!-- EDIT: your name -->
+      <h1 class="hero__name">Jordan<br>Ellis</h1>
+      <!-- EDIT: your role / tagline -->
+      <p class="hero__role">Full&#8209;Stack Developer — building fast, accessible products for the web.</p>
+
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View Work</a>
+        <!-- EDIT: point this at your real resume file -->
+        <a href="resume.pdf" class="btn btn--ghost" download>Download Résumé</a>
+      </div>
+
+      <ul class="hero__specs">
+        <li><span class="spec__label">STACK</span><span class="spec__value">React / Node / Postgres</span></li>
+        <li><span class="spec__label">BASED&nbsp;IN</span><span class="spec__value">Bengaluru, IN</span></li>
+        <li><span class="spec__label">STATUS</span><span class="spec__value">Open to work</span></li>
+      </ul>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span class="scroll-cue__line"></span> Scroll
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about" data-reveal>
+    <p class="section__eyebrow">01 — About</p>
+    <div class="about">
+      <div class="about__portrait" aria-hidden="true">
+        <span>JE</span>
+        <div class="about__portrait-frame">
+          <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+          <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+        </div>
+      </div>
+      <div class="about__copy">
+        <!-- EDIT: your bio -->
+        <h2 class="section__heading">I turn rough ideas into shipped, reliable software.</h2>
+        <p>Four years into a career split between product teams and freelance client work, I've learned that good engineering is mostly good judgment: knowing what to build, what to skip, and what to test twice. I work end to end — from a Figma file to a deployed, monitored API.</p>
+        <p>Outside of client work I maintain a couple of small open-source tools, write occasionally about frontend performance, and am slowly learning to solder.</p>
+        <div class="about__facts">
+          <div class="fact"><span class="fact__num">4+</span><span class="fact__label">Years building<br>production software</span></div>
+          <div class="fact"><span class="fact__num">23</span><span class="fact__label">Projects shipped<br>for clients & teams</span></div>
+          <div class="fact"><span class="fact__num">3</span><span class="fact__label">Open-source tools<br>actively maintained</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section--tinted" id="skills" data-reveal>
+    <p class="section__eyebrow">02 — Skills</p>
+    <h2 class="section__heading">Tools of the trade.</h2>
+
+    <div class="skills">
+      <div class="skill-group">
+        <h3 class="skill-group__title"><span class="skill-group__tag">FRONTEND</span></h3>
+        <ul class="skill-chips">
+          <li>JavaScript (ES2023)</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>CSS / Sass</li><li>Accessibility (WCAG)</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group__title"><span class="skill-group__tag">BACKEND</span></h3>
+        <ul class="skill-chips">
+          <li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>REST &amp; GraphQL</li><li>Redis</li><li>Python</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group__title"><span class="skill-group__tag">TOOLING</span></h3>
+        <ul class="skill-chips">
+          <li>Git / GitHub</li><li>Docker</li><li>CI / CD</li><li>AWS</li><li>Figma</li><li>Jest / Playwright</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects" data-reveal>
+    <p class="section__eyebrow">03 — Projects</p>
+    <h2 class="section__heading">Selected work.</h2>
+
+    <div class="projects">
+
+      <!-- EDIT: replace each project card with your own -->
+      <article class="project-card" data-reveal>
+        <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+        <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+        <div class="project-card__thumb project-card__thumb--a" aria-hidden="true">
+          <span class="project-card__index">FIG. 01</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Ledgerline</h3>
+          <p>A small-business invoicing dashboard with real-time payment tracking and automated late-fee reminders.</p>
+          <ul class="project-card__stack">
+            <li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Stripe</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" target="_blank" rel="noopener">Live ↗</a>
+            <a href="#" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-reveal>
+        <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+        <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+        <div class="project-card__thumb project-card__thumb--b" aria-hidden="true">
+          <span class="project-card__index">FIG. 02</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Pathwise</h3>
+          <p>A route-planning tool for delivery teams that batches stops and estimates fuel cost per route.</p>
+          <ul class="project-card__stack">
+            <li>Next.js</li><li>Mapbox</li><li>Express</li><li>Redis</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" target="_blank" rel="noopener">Live ↗</a>
+            <a href="#" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-reveal>
+        <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+        <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+        <div class="project-card__thumb project-card__thumb--c" aria-hidden="true">
+          <span class="project-card__index">FIG. 03</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Fieldnote</h3>
+          <p>An offline-first note-taking PWA for researchers, with tag-based search and CSV export.</p>
+          <ul class="project-card__stack">
+            <li>TypeScript</li><li>IndexedDB</li><li>Service Worker</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" target="_blank" rel="noopener">Live ↗</a>
+            <a href="#" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-reveal>
+        <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+        <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+        <div class="project-card__thumb project-card__thumb--d" aria-hidden="true">
+          <span class="project-card__index">FIG. 04</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Cloudline API</h3>
+          <p>An internal GraphQL gateway unifying five legacy REST services for a logistics client.</p>
+          <ul class="project-card__stack">
+            <li>GraphQL</li><li>Node.js</li><li>Docker</li><li>AWS</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" target="_blank" rel="noopener">Live ↗</a>
+            <a href="#" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ RESUME ============ -->
+  <section class="section section--tinted" id="resume" data-reveal>
+    <p class="section__eyebrow">04 — Resume</p>
+    <div class="resume-head">
+      <h2 class="section__heading">Where I've been.</h2>
+      <a href="resume.pdf" class="btn btn--primary" download>Download Résumé</a>
+    </div>
+
+    <div class="timeline">
+      <!-- EDIT: swap in your real experience / education -->
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__date">2023 — Now</div>
+        <div class="timeline__content">
+          <h3>Senior Frontend Developer</h3>
+          <p class="timeline__org">Northwind Studio</p>
+          <p>Lead frontend architecture for three client products; cut median page-load time by 40% through code-splitting and image pipeline work.</p>
+        </div>
+      </div>
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__date">2021 — 2023</div>
+        <div class="timeline__content">
+          <h3>Full-Stack Developer</h3>
+          <p class="timeline__org">Beacon Labs</p>
+          <p>Built and maintained internal tooling and customer-facing dashboards for a B2B SaaS platform serving 200+ companies.</p>
+        </div>
+      </div>
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__date">2019 — 2021</div>
+        <div class="timeline__content">
+          <h3>Junior Developer</h3>
+          <p class="timeline__org">Freelance</p>
+          <p>Delivered marketing sites and small e-commerce builds for local businesses; first hands-on experience with deploys and client feedback loops.</p>
+        </div>
+      </div>
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__date">2015 — 2019</div>
+        <div class="timeline__content">
+          <h3>B.Sc. Computer Science</h3>
+          <p class="timeline__org">State University</p>
+          <p>Focused coursework on distributed systems and human-computer interaction; senior project on low-bandwidth web delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact" data-reveal>
+    <p class="section__eyebrow">05 — Contact</p>
+    <div class="contact">
+      <div class="contact__copy">
+        <h2 class="section__heading">Let's build something.</h2>
+        <p>Open to freelance projects, full-time roles, and interesting conversations. The fastest way to reach me is email — I read everything.</p>
+        <ul class="contact__links">
+          <!-- EDIT: your real contact details -->
+          <li><span class="spec__label">EMAIL</span><a href="mailto:jordan.ellis@example.com">jordan.ellis@example.com</a></li>
+          <li><span class="spec__label">GITHUB</span><a href="#" target="_blank" rel="noopener">github.com/jordanellis</a></li>
+          <li><span class="spec__label">LINKEDIN</span><a href="#" target="_blank" rel="noopener">linkedin.com/in/jordanellis</a></li>
+        </ul>
+      </div>
+
+      <!-- Note: this form has no backend. Wire it to Formspree, Netlify Forms,
+           or your own endpoint before relying on it. See README. -->
+      <form class="contact__form" id="contactForm">
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block">Send Message</button>
+        <p class="contact__form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Jordan Ellis. Built with HTML, CSS &amp; JS.</p>
+  <a href="#top" class="footer__top">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
